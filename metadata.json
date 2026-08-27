@@ -1,0 +1,6 @@
+{
+  "name": "Vaidya Mithra",
+  "description": "A citizen-first digital public-health companion connecting patients, doctors, hospitals, and pharmacies through one secure digital health journey with QR identity and AI-assisted health navigation.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

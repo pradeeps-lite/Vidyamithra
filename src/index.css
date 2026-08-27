@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', sans-serif;
+    --font-body: 'Be Vietnam Pro', sans-serif;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #fff8f7;
+    color: #261819;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-display, .font-headline {
+    font-family: var(--font-display);
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+.material-symbols-outlined.fill {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Custom Range Scale for Report Saathi */
+.range-gradient {
+  background: linear-gradient(90deg, #ffdad6 0%, #84f9ba 35%, #84f9ba 65%, #ffdad6 100%);
+}
+
+/* Senior Mode Global Modifications */
+body.senior-mode {
+  font-size: 1.15rem !important;
+  letter-spacing: 0.02em;
+}
+
+body.senior-mode button, 
+body.senior-mode input, 
+body.senior-mode select {
+  min-height: 52px;
+  font-size: 1.1rem;
+}
+
+/* Timeline CSS */
+.timeline-line::before {
+  content: '';
+  position: absolute;
+  left: 23px;
+  top: 48px;
+  bottom: -24px;
+  width: 2px;
+  background-color: #f7dcdd;
+  z-index: 0;
+}
+.timeline-item:last-child .timeline-line::before {
+  display: none;
+}
+
